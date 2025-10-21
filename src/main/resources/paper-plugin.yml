@@ -1,0 +1,9 @@
+name: ElytraDurabilityFix
+version: '1.0'
+main: net.berrypvp.elytraDurability.ElytraDurabilityFix
+api-version: '1.21.4'
+load: STARTUP
+description: Removes infinite elytra trick and RNG from Unbreaking in specific worlds
+authors:
+  - MatuMaKa
+  - BerryPvP
