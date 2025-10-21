@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="ElytraDurabilityFix">
+    <output-path>$PROJECT_DIR$/out/artifacts/ElytraDurabilityFix</output-path>
+    <root id="archive" name="ElytraDurabilityFix.jar">
+      <element id="module-output" name="Berry-ElytraDurability" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/resources/paper-plugin.yml" />
+      <element id="file-copy" path="$PROJECT_DIR$/src/main/resources/config.yml" />
+    </root>
+  </artifact>
+</component>
